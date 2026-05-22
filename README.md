@@ -1,4 +1,4 @@
-## Hi there 👋
+![g](https://files.catbox.moe/odlurp.png)
 
 <!--
 **appleellique/appleellique** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
